@@ -1,0 +1,30 @@
+{
+  "name": "kappa-re-login-web-extension",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/jimzord12/kappa-re-login-web-extension#readme",
+  "bugs": {
+    "url": "https://github.com/jimzord12/kappa-re-login-web-extension/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jimzord12/kappa-re-login-web-extension.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "typescript": "^5.9.3"
+  }
+}
